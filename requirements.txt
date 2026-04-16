@@ -1,0 +1,4 @@
+transformers==5.5.4
+fastapi==0.135.3
+pydantic==2.13.1
+uvicorn==0.38.0
